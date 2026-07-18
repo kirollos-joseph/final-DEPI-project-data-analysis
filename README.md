@@ -113,8 +113,9 @@ The work included contributions from all team members across different phases of
 
 Mechatronics Engineering Student
 
-- GitHub: https://github.com/kirollos-joseph
-- LinkedIn: https://www.linkedin.com/in/kirollos-joseph/
+- GitHub: [@kirollos-joseph](https://github.com/kirollos-joseph)
+- LinkedIn: [kirollos-joseph](https://www.linkedin.com/in/kirollos-joseph/)
+- Credly: [kirollos-joseph](https://www.credly.com/users/kirollos-joseph)
 
 ---
 
